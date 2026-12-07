@@ -6,14 +6,6 @@
 
 **Woodfish / 木鱼**
 
-</div>
-
-# 关于我 / About Me
-
-你好，我是 Woodfish，江西财经大学本科在读。
-
-Hi, I'm Woodfish, an undergraduate at Jiangxi University of Finance and Economics.
-
 ## 个人网页 / Personal Website
 
 [**woodfish.site · WoodFishNest / 木鱼的鱼窝**](https://blog.woodfish.site)
