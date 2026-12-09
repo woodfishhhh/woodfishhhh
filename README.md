@@ -26,14 +26,10 @@
 >
 > **Song of Divination: On Diligence** \
 > — by Muyu \
-> With steadfast will, let diligence be your root, \
-> And waste no breath complaining of the pain. \
-> Through endless days and nights of heavy toil, \
-> Let drops of sweat your weary collar stain. \
-> To sigh and groan when no true ill is borne \
-> Will only draw the idle crowd's disdain. \
-> May that bright day of rich, full harvest come, \
-> And smile to see the world in calm remain.
+> With steadfast will, let diligence be your root, And waste no breath complaining of the pain. \
+> Through endless days and nights of heavy toil, Let drops of sweat your weary collar stain. \
+> To sigh and groan when no true ill is borne. Will only draw the idle crowd's disdain. \
+> May that bright day of rich, full harvest come, And smile to see the world in calm remain.
 
 ## 贡献轨迹 / Contribution Trail
 
