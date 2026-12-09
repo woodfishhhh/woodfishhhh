@@ -16,22 +16,23 @@
 - **邮箱 / Email**：[woodfishhhh@163.com](mailto:woodfishhhh@163.com)
 - **哔哩哔哩 / Bilibili**：[space.bilibili.com/359728114](https://space.bilibili.com/359728114)
 - **网易云音乐 / NetEase Cloud Music**：[木鱼 / woodfish](https://music.163.com/artist?id=36291742)
-> 《卜算子·勤》
-> 木鱼
-> 志坚勤为本，莫凭苦中鸣。
-> 夜以继日工作辛，汗水洒衣襟。
-> 无病叹呻吟，空自惹人评。
+
+> **《卜算子·勤》** \
+> —— 木鱼 \
+> 志坚勤为本，莫凭苦中鸣。 \
+> 夜以继日工作辛，汗水洒衣襟。 \
+> 无病叹呻吟，空自惹人评。 \
 > 愿得硕果累累日，笑看世间宁。
-> 
-> Song of Divination: On Diligence
-> — by Muyu
-> With steadfast will, let diligence be your root,
-> And waste no breath complaining of the pain.
-> Through endless days and nights of heavy toil,
-> Let drops of sweat your weary collar stain.
-> To sigh and groan when no true ill is borne
-> Will only draw the idle crowd's disdain.
-> May that bright day of rich, full harvest come,
+>
+> **Song of Divination: On Diligence** \
+> — by Muyu \
+> With steadfast will, let diligence be your root, \
+> And waste no breath complaining of the pain. \
+> Through endless days and nights of heavy toil, \
+> Let drops of sweat your weary collar stain. \
+> To sigh and groan when no true ill is borne \
+> Will only draw the idle crowd's disdain. \
+> May that bright day of rich, full harvest come, \
 > And smile to see the world in calm remain.
 
 ## 贡献轨迹 / Contribution Trail
